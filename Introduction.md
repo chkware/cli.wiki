@@ -27,8 +27,8 @@ So, clearly enough I think this situation needs to be improved. This is my motiv
 
 ### For whom
 
-The focused users for this project is everyone involved in a project, given they have some testing basic. Regardless of programming knowledge it should be very easy to learn and use. In pactical cases, software testers / QAs, developers, PM/POs, are the people should be able to use it rigorously.
-
-
-After installation you will have a command named `chk` to work with.
-, and save them as `.chk` files
+The focused users of chkware are everyone involved in an API project, given they have some testing basics. Regardless of programming knowledge it should be very easy to learn and use. In practical cases, software testers / QAs, developers, PM/POs, are the people should be able to use it rigorously.
+ 
+- This project is particularly helpful if you are developing an API oriented project.
+- Test websites or web interfaces are not in the project focus for now.
+- Also, seeding data, validating data in DB, is out of this project score for now.
