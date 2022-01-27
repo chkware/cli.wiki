@@ -4,10 +4,11 @@ To quick start let's try with something fresh, and live. We will test COVID-19 d
 
 ### Steps:
 
-1. Register or login to https://rapidapi.com
-2. Subscribe to https://rapidapi.com/Gramzivi/api/covid-19-data/ this source.
-3. Create a directory called `~/project` and `covid-19.chk` in it
-4. Now open `covid-19.chk` file and add following data
+1. Setup `chk`
+2. Register or login to https://rapidapi.com
+3. Subscribe to https://rapidapi.com/Gramzivi/api/covid-19-data/ this source.
+4. Create a directory called `~/project` and `covid-19.chk` in it
+5. Now open `covid-19.chk` file and add following data
 ```yaml
 ---
 request:
