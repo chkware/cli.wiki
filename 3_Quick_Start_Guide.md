@@ -1,4 +1,4 @@
-> To start quick make sure you have [installation step](wiki/2_Installation_Guide.md) completed.
+> To start quick make sure you have [installation step](/wiki/2_Installation_Guide.md) completed.
 
 To quick start let's try with something fresh, and live. We will test COVID-19 data from RapidAPI.
 
